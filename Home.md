@@ -65,26 +65,6 @@ yaml
 Copy code
 4. Craft Coca Cola Espuma and drink it (at your own risk).  
 
----
-
-## ❓ FAQ
-**Q: Does Coca Cola Espuma heal me?**  
-A: Nope. It *destroys* you.  
-
-**Q: Can I survive drinking it?**  
-A: Only if you’re at full health. You’ll be left with half a heart.  
-
-**Q: Can mobs drink it?**  
-A: No, but it would be hilarious.  
-
-**Q: Can I stack cans?**  
-A: Yes, but drinking multiple = multiple explosions.  
-
-**Q: Why does this exist?**  
-A: Because cursed datapacks are peak Minecraft comedy.  
-
----
-
 ## ⚡ Changelog
 ### v1.0.0
 - Added crafting recipe.  
