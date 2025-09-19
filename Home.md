@@ -80,3 +80,5 @@ Copy code
 - **Special thanks:** Anyone brave enough to drink this soda 💀🥤  
 
 ---
+
+👉 Check out the [FAQ page](faq.md) for more questions & answers.
